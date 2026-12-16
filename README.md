@@ -23,6 +23,7 @@
 | [2368-reachable-nodes-with-restrictions](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 | [0410-split-array-largest-sum](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
