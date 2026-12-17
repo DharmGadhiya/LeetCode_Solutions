@@ -24,6 +24,7 @@
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -240,4 +241,8 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
