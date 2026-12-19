@@ -6,6 +6,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0051-n-queens](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0137-single-number-ii) |
@@ -169,6 +170,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
 ## Tree
 |  |
@@ -245,6 +247,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
