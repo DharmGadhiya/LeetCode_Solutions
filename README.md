@@ -10,6 +10,7 @@
 | [0078-subsets](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
 | [0300-longest-increasing-subsequence](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0561-array-partition](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0561-array-partition) |
@@ -101,6 +102,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
 | [1922-count-good-numbers](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1922-count-good-numbers) |
 ## Sliding Window
 |  |
@@ -252,9 +254,26 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
