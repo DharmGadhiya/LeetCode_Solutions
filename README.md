@@ -25,6 +25,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2104-sum-of-subarray-ranges](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -84,6 +85,7 @@
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -284,4 +286,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0204-count-primes) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
