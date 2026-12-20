@@ -21,6 +21,7 @@
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1539-kth-missing-positive-number](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1539-kth-missing-positive-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1992-find-all-groups-of-farmland) |
