@@ -63,6 +63,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -82,6 +83,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -107,6 +109,7 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -142,12 +145,14 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2402-meeting-rooms-iii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2402-meeting-rooms-iii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting Sort
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0561-array-partition) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
