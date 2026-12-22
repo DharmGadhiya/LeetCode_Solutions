@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0051-n-queens](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0073-set-matrix-zeroes) |
@@ -126,6 +127,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -139,6 +141,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0561-array-partition](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/0561-array-partition) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1710-maximum-units-on-a-truck](https://github.com/DharmGadhiya/LeetCode_Solutions/tree/master/1710-maximum-units-on-a-truck) |
